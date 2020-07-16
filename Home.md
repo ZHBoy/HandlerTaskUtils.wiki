@@ -101,3 +101,13 @@ public class HandlerTaskUtils {
     }
 }
 ```
+**使用方式**
+```
+   HandlerTaskUtils.getInstance().postHandlerTask {
+            //需要延迟加载的逻辑，比如在Application中延迟加载一些配置
+        }
+```
+**释放资源**
+```
+HandlerTaskUtils.getInstance().destroy()
+```
